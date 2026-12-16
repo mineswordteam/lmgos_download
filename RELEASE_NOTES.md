@@ -1,3 +1,49 @@
+# LMG OS 2.0 — Release notes / یادداشت انتشار
+
+**Minesword Team · Repair, Customize & Gaming**
+
+## English
+LMG OS 2.0 is the biggest update so far.
+
+**What is new**
+- **Repair:** if the system cannot start it opens a repair screen by itself (terminal, restore a backup, continue booting, repair). Repair replaces damaged system files with healthy ones from the ISO copy kept on your disk; your files stay untouched. "LMG OS Repair Options" is in the boot menu.
+- **Backup and Accounts** in the Control Panel (create and manage users).
+- **LMG Customize:** colours, boot and shutdown screens, cursor, start button, icons, start menu and desktop layout. The name "LMG OS" always stays.
+- **New sidebar** with widgets you choose, its side and its width.
+- **LMG Game Center:** native, Wine and Steam games in one place, launch animation, lighter system while playing, FPS / CPU / GPU / temperature overlay, games started from anywhere are noticed, many Wine fixes.
+- **New Task Manager** and **new Package Manager**; LMG Store installs are more reliable with a truthful progress bar.
+- **LMG Driver:** drivers (gaming drivers too) install without a restart where the hardware allows it; printers are set up by themselves.
+- **LMG Connector** problems fixed. **MineSword Office** and **MineCoder** are included.
+- **New boot animation**, a shutdown animation that always plays fully, smoother animations; many reported bugs fixed (white file dialogs, blue console screen at boot, installing downloaded drivers).
+
+**Upgrading:** from 1.x open Control Panel → LMG Update, or boot the 2.0 ISO and choose **Upgrade**. Your files, settings and programs are kept; back up important data first and keep at least 5 GB free.
+
+**Files in this release:** `LMG-OS-2.0-amd64.iso` and its `.sha256`. Check it with `sha256sum -c LMG-OS-2.0-amd64.iso.sha256`.
+
+**Known limitations:** still a beta; report bugs to minesword.team.iran@gmail.com with your computer model and a photo of the error.
+
+## فارسی
+LMG OS 2.0 بزرگ‌ترین به‌روزرسانی تا امروز است.
+
+**تازه‌ها**
+- **تعمیر (Repair):** اگر سیستم روشن نشود خودش به صفحهٔ تعمیر می‌رود (ترمینال، بازگردانی بکاپ، ادامهٔ بوت، تعمیر). تعمیر فایل‌های خراب را با فایل‌های سالم نسخهٔ ISO روی دیسک عوض می‌کند و فایل‌های شما دست نمی‌خورد. گزینهٔ «LMG OS Repair Options» در منوی بوت هست.
+- **بکاپ و مدیریت حساب‌ها** در پنل کنترل.
+- **LMG Customize:** رنگ‌ها، صفحهٔ بوت و خاموشی، ماوس، دکمهٔ شروع، آیکن‌ها، منوی شروع و چیدمان دسکتاپ. نام «LMG OS» همیشه می‌ماند.
+- **سایدبار جدید** با ویجت‌های انتخابی، جا و عرض قابل تنظیم.
+- **LMG Game Center:** بازی‌های بومی، Wine و Steam در یک جا، انیمیشن شروع، سیستم سبک‌تر هنگام بازی، نمایش FPS و پردازنده و گرافیک و دما، شناسایی بازی‌هایی که از هرجا باز می‌شوند، اصلاحات زیاد Wine.
+- **تسک‌منیجر جدید** و **پکیج‌منیجر جدید**؛ نصب از LMG Store مطمئن‌تر شد و نوار پیشرفت واقعی است.
+- **LMG Driver:** درایورها (حتی درایور بازی) تا جایی که سخت‌افزار اجازه بدهد بدون ریستارت نصب می‌شوند؛ چاپگرها خودکار راه‌اندازی می‌شوند.
+- مشکلات **LMG Connector** رفع شد. **MineSword Office** و **MineCoder** همراه سیستم است.
+- **انیمیشن بوت جدید**، انیمیشن خاموشی که همیشه کامل پخش می‌شود، انیمیشن‌های روان‌تر؛ باگ‌های زیادی رفع شد (پنجره‌های سفید انتخاب فایل، صفحهٔ آبی کنسول هنگام بوت، نصب درایورهای دانلودشده).
+
+**آپگرید:** از 1.x در پنل کنترل ← LMG Update، یا ISO نسخهٔ 2.0 را بوت و در نصاب **Upgrade** را انتخاب کنید. فایل‌ها، تنظیمات و برنامه‌ها می‌مانند؛ قبلش از داده‌های مهم بکاپ بگیرید و دست‌کم ۵ گیگابایت فضای آزاد داشته باشید.
+
+**فایل‌های این ریلیز:** `LMG-OS-2.0-amd64.iso` و `.sha256` آن. با `sha256sum -c LMG-OS-2.0-amd64.iso.sha256` بررسی کنید.
+
+**محدودیت‌های شناخته‌شده:** هنوز بتا است؛ باگ‌ها را با مدل کامپیوتر و عکس خطا به minesword.team.iran@gmail.com بفرستید.
+
+---
+
 # LMG OS 1.2 — Release notes / یادداشت انتشار
 
 **Minesword Team · November 19, 2026 / ۲۸ آبان ۱۴۰۵**
