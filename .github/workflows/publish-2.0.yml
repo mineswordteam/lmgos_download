@@ -1,0 +1,32 @@
+name: Publish LMG OS 2.0
+on:
+  workflow_dispatch:
+    inputs:
+      build: { description: "Release of lmg-os/Lmgosbuild to take files from", default: "build-62" }
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download every file of the build release (the build repo must be public while this runs)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir out
+          gh release download "${{ inputs.build }}" -R lmg-os/Lmgosbuild -D out
+          cd out
+          rm -f LMG-OS-net-amd64.iso LMG-OS-net-amd64.iso.sha256 LMG-OS-update-from-build-57-to-build-62.xdelta*
+          sha256sum -c LMG-OS-amd64.iso.sha256
+          mv LMG-OS-amd64.iso LMG-OS-2.0-amd64.iso
+          sha256sum LMG-OS-2.0-amd64.iso > LMG-OS-2.0-amd64.iso.sha256
+          rm -f LMG-OS-amd64.iso.sha256
+          cd ..
+          cp LICENSE MANUAL.en.md MANUAL.fa.md out/
+          python3 -c "s=open('RELEASE_NOTES.md').read();open('notes.md','w').write(s[:s.index('---')].strip()+'\n')"
+          ls -la out
+      - name: Create the release, write the notes and upload all files
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release create v2.0 out/* --repo "${{ github.repository }}" --target main --latest --title "LMG OS v2.0" --notes-file notes.md
